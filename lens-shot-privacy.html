@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – Lens Shot</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #0a0c10;
+      --surface: #12151c;
+      --border: #1e2330;
+      --accent: #4f9cf9;
+      --accent2: #a78bfa;
+      --text: #e2e8f0;
+      --muted: #64748b;
+      --serif: 'DM Serif Display', Georgia, serif;
+      --sans: 'DM Sans', system-ui, sans-serif;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--sans);
+      font-size: 16px;
+      line-height: 1.75;
+      min-height: 100vh;
+    }
+
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image:
+        radial-gradient(1px 1px at 20% 15%, rgba(255,255,255,.35) 0%, transparent 100%),
+        radial-gradient(1px 1px at 80% 30%, rgba(255,255,255,.25) 0%, transparent 100%),
+        radial-gradient(1px 1px at 45% 65%, rgba(255,255,255,.3) 0%, transparent 100%),
+        radial-gradient(1px 1px at 70% 80%, rgba(255,255,255,.2) 0%, transparent 100%),
+        radial-gradient(1.5px 1.5px at 10% 55%, rgba(255,255,255,.2) 0%, transparent 100%),
+        radial-gradient(1px 1px at 90% 10%, rgba(255,255,255,.25) 0%, transparent 100%),
+        radial-gradient(1px 1px at 35% 40%, rgba(255,255,255,.15) 0%, transparent 100%),
+        radial-gradient(1px 1px at 60% 90%, rgba(255,255,255,.2) 0%, transparent 100%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    header {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+      padding: 72px 24px 48px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .logo-ring {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      margin-bottom: 20px;
+      font-size: 28px;
+    }
+
+    header h1 {
+      font-family: var(--serif);
+      font-size: clamp(2rem, 5vw, 3rem);
+      letter-spacing: -.5px;
+      background: linear-gradient(120deg, #fff 30%, var(--accent2));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    header .subtitle {
+      margin-top: 10px;
+      color: var(--muted);
+      font-size: .9rem;
+      font-weight: 300;
+      letter-spacing: .3px;
+    }
+
+    main {
+      position: relative;
+      z-index: 1;
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 56px 24px 96px;
+    }
+
+    .section {
+      margin-bottom: 48px;
+      padding: 32px 36px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      transition: border-color .2s;
+    }
+
+    .section:hover { border-color: #2d3550; }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .section-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--accent)22, var(--accent2)22);
+      border: 1px solid var(--accent)44;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 17px;
+      flex-shrink: 0;
+    }
+
+    h2 {
+      font-family: var(--serif);
+      font-size: 1.3rem;
+      font-weight: 400;
+      color: #f1f5f9;
+      letter-spacing: -.2px;
+    }
+
+    p { color: #94a3b8; font-size: .95rem; font-weight: 300; }
+    p + p { margin-top: 12px; }
+
+    ul { margin-top: 10px; padding-left: 0; list-style: none; }
+    ul li {
+      position: relative;
+      padding-left: 20px;
+      color: #94a3b8;
+      font-size: .95rem;
+      font-weight: 300;
+      margin-bottom: 6px;
+    }
+    ul li::before {
+      content: '—';
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-size: .8rem;
+      top: 3px;
+    }
+
+    .highlight {
+      display: inline-block;
+      background: linear-gradient(135deg, var(--accent)18, var(--accent2)18);
+      border: 1px solid var(--accent)33;
+      border-radius: 6px;
+      padding: 2px 8px;
+      font-size: .85rem;
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    .contact-box {
+      margin-top: 16px;
+      padding: 18px 22px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      font-size: .9rem;
+      line-height: 2;
+    }
+
+    .contact-box a { color: var(--accent); text-decoration: none; }
+    .contact-box a:hover { text-decoration: underline; }
+
+    footer {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+      padding: 32px 24px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: .82rem;
+    }
+
+    @media (max-width: 600px) {
+      .section { padding: 24px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo-ring">🔭</div>
+  <h1>Privacy Policy</h1>
+  <p class="subtitle">Lens Shot &nbsp;·&nbsp; Last updated: April 2025</p>
+</header>
+
+<main>
+
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">📋</div>
+      <h2>Overview</h2>
+    </div>
+    <p>
+      <strong style="color:#e2e8f0">Lens Shot</strong> is a mobile game developed by Ozcorps Game.
+      This Privacy Policy explains what information we collect when you use our app, how we use it,
+      and the choices you have regarding your data.
+    </p>
+    <p>By downloading or using Lens Shot, you agree to the terms described in this policy.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">📦</div>
+      <h2>Information We Collect</h2>
+    </div>
+    <p>Lens Shot may collect the following types of data:</p>
+    <ul>
+      <li><strong style="color:#e2e8f0">Game Progress Data:</strong> Level completion, star ratings, in-game currency balances, and other gameplay state stored locally on your device.</li>
+      <li><strong style="color:#e2e8f0">Device Information:</strong> Operating system version, device model, and screen resolution for debugging and compatibility purposes.</li>
+      <li><strong style="color:#e2e8f0">Advertising ID (GAID):</strong> Google's resettable advertising identifier used for personalized or non-personalized ad delivery via AdMob.</li>
+      <li><strong style="color:#e2e8f0">Analytics Data:</strong> Session duration, feature usage, and in-app behavior statistics collected anonymously to improve the game.</li>
+      <li><strong style="color:#e2e8f0">Crash Reports:</strong> Automatic error logs sent when the app crashes, containing device state and stack traces (no personal data).</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">🚫</div>
+      <h2>Information We Do NOT Collect</h2>
+    </div>
+    <p>Lens Shot <span class="highlight">never collects</span>:</p>
+    <ul>
+      <li>Name, phone number, or any personal identifiers</li>
+      <li>Location data (GPS or network-based)</li>
+      <li>Camera, microphone, or contacts access</li>
+      <li>Financial or payment information (all purchases are processed by Google Play)</li>
+      <li>Browsing history or data from other apps</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">🔧</div>
+      <h2>How We Use Your Information</h2>
+    </div>
+    <p>Collected data is used solely for the following purposes:</p>
+    <ul>
+      <li>Saving and restoring your game progress on-device</li>
+      <li>Detecting bugs and improving game stability and performance</li>
+      <li>Displaying advertisements through Google AdMob</li>
+      <li>Analyzing anonymous usage patterns to improve gameplay experience</li>
+    </ul>
+    <p style="margin-top:12px">We do not sell, rent, or trade your data to any third party for marketing purposes.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">🤝</div>
+      <h2>Third-Party Services</h2>
+    </div>
+    <p>Lens Shot integrates the following third-party services, each governed by their own privacy policies:</p>
+    <ul>
+      <li><strong style="color:#e2e8f0">Google AdMob</strong> — In-app advertisement delivery</li>
+      <li><strong style="color:#e2e8f0">Firebase Analytics</strong> — Anonymous usage analytics</li>
+      <li><strong style="color:#e2e8f0">Firebase Crashlytics</strong> — Crash and error reporting</li>
+      <li><strong style="color:#e2e8f0">Google Play Games Services</strong> — Leaderboards and achievements (optional sign-in)</li>
+    </ul>
+    <p style="margin-top:12px">You can review Google's Privacy Policy at <a href="https://policies.google.com/privacy" style="color:var(--accent)">policies.google.com/privacy</a>.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">👦</div>
+      <h2>Children's Privacy</h2>
+    </div>
+    <p>
+      Lens Shot does not knowingly collect personal information from children under the age of 13.
+      The app is designed in compliance with Google Play's Families Policy and COPPA regulations.
+    </p>
+    <p>
+      If you are a parent or guardian and believe your child has provided us with personal information,
+      please contact us at the address below and we will promptly delete such data.
+    </p>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">🔒</div>
+      <h2>Data Security</h2>
+    </div>
+    <p>
+      Game progress is stored locally on your device. If cloud backup is enabled via Google Play Games Services,
+      data is transmitted using Google's encrypted infrastructure. We apply industry-standard measures to
+      protect any data processed through our services.
+    </p>
+    <p>
+      No method of transmission over the internet is 100% secure. We strive to use commercially acceptable
+      means to protect your information but cannot guarantee absolute security.
+    </p>
+  </div>
+
+
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">✏️</div>
+      <h2>Policy Updates</h2>
+    </div>
+    <p>
+      We may update this Privacy Policy from time to time. When we do, we will revise the
+      "Last updated" date at the top of this page. For significant changes, we will provide
+      an in-app notification. Your continued use of the app after any changes constitutes
+      acceptance of the updated policy.
+    </p>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">✉️</div>
+      <h2>Contact Us</h2>
+    </div>
+    <p>If you have any questions or requests regarding this Privacy Policy, please reach out:</p>
+    <div class="contact-box">
+      📧 Email: <a href="mailto:ozcorpsgame@gmail.com">ozcorpsgame@gmail.com</a><br/>
+      🏢 Developer: <strong style="color:#e2e8f0">Ozcorps Game</strong><br/>
+      🌍 Country: Turkey
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  © 2025 Ozcorps Game · All rights reserved &nbsp;·&nbsp; Lens Shot Privacy Policy
+</footer>
+
+</body>
+</html>
